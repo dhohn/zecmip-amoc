@@ -1,8 +1,7 @@
 # ZECMIP AMOC
 
-AMOC workflow by David Hohn. Cite it using [`CITATION.cff`](CITATION.cff)
-and cite ESMValTool and the CMIP6 input datasets using the reference run's
-citation links.
+AMOC workflow by David Hohn. Originally on a private GEOMAR repo from
+2023, revived and republished here with some LLM assistance.
 
 Atlantic meridional overturning circulation (AMOC) for eight CMIP6/ZECMIP
 models. The [ESMValCore 2.15.0 AMOC derivation](https://github.com/ESMValGroup/ESMValCore/blob/v2.15.0/esmvalcore/preprocessor/_derive/amoc.py)
