@@ -1,0 +1,14 @@
+name: zecmip-amoc
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - esmvaltool-python=2.15.0
+  - esmvalcore=2.15.0
+  # The macOS HDF5 2.2 stack crashed while saving the CESM2 NetCDF4 output.
+  - hdf5=1.14.6
+  - libnetcdf=4.10.1
+  - prov<3
+  - tabulate
+  - isodate
+  - nco

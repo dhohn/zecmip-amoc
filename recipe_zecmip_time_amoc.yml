@@ -1,0 +1,115 @@
+# ESMValTool
+# recipe_zecmip_time.yml
+---
+documentation:
+  description: ZECMIP AMOC time series. AMOC workflow by David Hohn.
+  title: Time series in ZECMIP
+  authors:
+    - unmaintained
+
+datasets:
+  # NB unusual "grid" for NorESM and MIROC
+  - {dataset: ACCESS-ESM1-5,  project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f1, grid: gn, timerange: 0101/0200}
+  - {dataset: ACCESS-ESM1-5,  project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f1, grid: gn, timerange: 0168/0268}
+  - {dataset: ACCESS-ESM1-5,  project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f1, grid: gn, timerange: 0101/0268}
+  - {dataset: CESM2,          project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f1, grid: gn, timerange: 0001/0100}
+  - {dataset: CESM2,          project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f1, grid: gn, timerange: 0068/0217}
+  - {dataset: CESM2,          project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f1, grid: gn, timerange: 0001/0217}
+  - {dataset: CanESM5,        project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p2f1, grid: gn, timerange: 1850/1999}
+  - {dataset: CanESM5,        project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p2f1, grid: gn, timerange: 1911/2010}
+  - {dataset: CanESM5,        project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p2f1, grid: gn, timerange: 1850/2010}
+  - {dataset: GISS-E2-1-G,    project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f1, grid: gn, timerange: 1850/1999}
+  - {dataset: GISS-E2-1-G-CC, project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f1, grid: gn, timerange: 1920/2099}
+  # NB: GISS-E2-1-G 1pctCO2 is symlinked into GISS-E2-1-G-CC
+  # NBB: not only the dirs but also the data files themselves!
+  - {dataset: GISS-E2-1-G-CC, project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f1, grid: gn, timerange: 1850/2099}
+  # - {dataset: [GISS-E2-1-G, GISS-E2-1-G-CC], project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f1, grid: gn, timerange: 1850/2099}
+  - {dataset: MIROC-ES2L,     project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f2, grid: gr, timerange: 1850/1999}
+  - {dataset: MIROC-ES2L,     project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f2, grid: gr, timerange: 1913/2160}
+  - {dataset: MIROC-ES2L,     project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f2, grid: gr, timerange: 1850/2160}
+  - {dataset: MPI-ESM1-2-LR,  project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f1, grid: gn, timerange: 1850/1999}
+  - {dataset: MPI-ESM1-2-LR,  project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f1, grid: gn, timerange: 1915/2099}
+  - {dataset: MPI-ESM1-2-LR,  project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f1, grid: gn, timerange: 1850/2099}
+  - {dataset: NorESM2-LM,     project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f1, grid: grz, timerange: 0001/0100}
+  - {dataset: NorESM2-LM,     project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f1, grid: grz, timerange: 0067/0166}
+  - {dataset: NorESM2-LM,     project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f1, grid: grz, timerange: 0001/0166}
+  - {dataset: UKESM1-0-LL,    project: CMIP6, exp: 1pctCO2,               ensemble: r1i1p1f2, grid: gn, timerange: 1850/1999}
+  - {dataset: UKESM1-0-LL,    project: CMIP6, exp: esm-1pct-brch-1000PgC, ensemble: r1i1p1f2, grid: gn, timerange: 1916/2181}
+  - {dataset: UKESM1-0-LL,    project: CMIP6, exp: [1pctCO2, esm-1pct-brch-1000PgC], ensemble: r1i1p1f2, grid: gn, timerange: 1850/2181}
+
+
+preprocessors:
+  concatenate:
+    experiments_first: True
+  pp_amoc_11year_rolling_window:
+    convert_units:
+      units: Tg s-1
+    timeseries_filter:
+      window: 132
+      span: 132
+      filter_stats: mean
+    # annual_statistics:
+    #   operator: mean
+      
+diagnostics:
+  plot_all:
+    description: time series AMOC
+    variables:
+      amoc_1pct:
+        short_name: amoc
+        mip: Omon
+        derive: true
+        force_derivation: false
+        preprocessor: pp_amoc_11year_rolling_window
+        # excluded_datasets:
+        #   - {exp: esm-1pct-brch-1000PgC}
+      # amoc_brch:
+      #   short_name: amoc
+      #   mip: Omon
+      #   derive: true
+      #   force_derivation: false
+      #   preprocessor: pp_amoc_11year_rolling_window
+        # excluded_datasets:
+        #   - {exp: 1pctCO2}
+    scripts:
+      my_time_series:
+        script: my_time_series.py
+        start_time: branch-P50Y # branch
+        end_time: branch+P50Y
+        mean_window: P20Y
+        compute: something else
+        grouping: all
+  plot_onebyone:
+    description: time series AMOC
+    variables:
+      amoc:
+        short_name: amoc
+        mip: Omon
+        derive: true
+        force_derivation: false
+        preprocessor: pp_amoc_11year_rolling_window
+    scripts:
+      my_time_series:
+        script: my_time_series.py
+        start_time: branch-P50Y # branch
+        end_time: branch+P50Y
+        mean_window: P20Y
+        compute: something else
+        grouping: onebyone
+  table:
+    description: time series AMOC
+    variables:
+      amoc:
+        short_name: amoc
+        mip: Omon
+        derive: true
+        force_derivation: false
+        preprocessor: pp_amoc_11year_rolling_window
+    scripts:
+      my_time_series:
+        script: my_time_series.py
+        start_time: branch-P50Y # branch
+        end_time: branch+P50Y
+        mean_window: P20Y
+        compute: table
+        # grouping: onebyone

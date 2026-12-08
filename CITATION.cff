@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below and cite the CMIP6 input datasets listed in the reference run."
+title: "ZECMIP AMOC"
+type: software
+authors:
+  - given-names: David
+    family-names: Hohn

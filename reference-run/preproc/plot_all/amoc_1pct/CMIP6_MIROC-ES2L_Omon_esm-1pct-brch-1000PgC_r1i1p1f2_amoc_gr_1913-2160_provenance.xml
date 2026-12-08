@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<prov:document xmlns:project="https://www.esmvaltool.org/project" xmlns:recipe="https://www.esmvaltool.org/recipe" xmlns:author="https://www.esmvaltool.org/author" xmlns:task="https://www.esmvaltool.org/task" xmlns:file="https://www.esmvaltool.org/file" xmlns:software="https://www.esmvaltool.org/software" xmlns:attribute="https://www.esmvaltool.org/attribute" xmlns:preprocessor="https://www.esmvaltool.org/preprocessor" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <prov:entity prov:id="file:/CMIP6/C4MIP/MIROC/MIROC-ES2L/esm-1pct-brch-1000PgC/r1i1p1f2/Omon/msftmz/gr/v20210317/msftmz_Omon_MIROC-ES2L_esm-1pct-brch-1000PgC_r1i1p1f2_gr_191301-211212.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>23010.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:creation_date>2021-02-01T09:31:53Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.28</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>2</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.MIROC.MIROC-ES2L.esm-1pct-brch-1000PgC.none.r1i1p1f2</attribute:further_info_url>
+    <attribute:grid>data regridded to a CMIP6 standard 1x1 degree latxlon</attribute:grid>
+    <attribute:grid_label>gr</attribute:grid_label>
+    <attribute:history>2021-02-01T09:31:53Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>JAMSTEC (Japan Agency for Marine-Earth Science and Technology, Kanagawa 236-0001, Japan), AORI (Atmosphere and Ocean Research Institute, The University of Tokyo, Chiba 277-8564, Japan), NIES (National Institute for Environmental Studies, Ibaraki 305-8506, Japan), and R-CCS (RIKEN Center for Computational Science, Hyogo 650-0047, Japan)</attribute:institution>
+    <attribute:institution_id>MIROC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by MIROC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses/). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file). The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:nominal_resolution>1x1 degree</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>esm-1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>MIROC-ES2L</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1850-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f2</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:source>MIROC-ES2L (2018): 
+aerosol: SPRINTARS6.0
+atmos: CCSR AGCM (T42; 128 x 64 longitude/latitude; 40 levels; top level 3 hPa)
+atmosChem: none
+land: MATSIRO6.0+VISIT-e ver.1.0
+landIce: none
+ocean: COCO4.9 (tripolar primarily 1deg; 360 x 256 longitude/latitude; 63 levels; top grid cell 0-2 m)
+ocnBgchem: OECO ver.2.0; NPZD-type with C/N/P/Fe/O cycles
+seaIce: COCO4.9</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/MIROC/MIROC-ES2L/esm-1pct-brch-1000PgC/r1i1p1f2/Omon/msftmz/gr/v20210317/msftmz_Omon_MIROC-ES2L_esm-1pct-brch-1000PgC_r1i1p1f2_gr_191301-211212.nc</attribute:source_file>
+    <attribute:source_id>MIROC-ES2L</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(06 November 2018) MD5:d0a12333b2450fdd2d9d815a3ed90e4f</attribute:table_info>
+    <attribute:title>MIROC-ES2L output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/adc6c882-7891-42a2-a92c-f05d9552bdd2</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f2</attribute:variant_label>
+  </prov:entity>
+  <prov:activity prov:id="task:plot_all/amoc_1pct"/>
+  <prov:entity prov:id="recipe:recipe_zecmip_time_amoc.yml">
+    <attribute:description>Time series in ZECMIP</attribute:description>
+    <attribute:references>[]</attribute:references>
+  </prov:entity>
+  <prov:entity prov:id="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc">
+    <attribute:activity>C4MIP</attribute:activity>
+    <attribute:alias>MIROC-ES2L_esm-1pct-brch-1000PgC</attribute:alias>
+    <attribute:dataset>MIROC-ES2L</attribute:dataset>
+    <attribute:derive>True</attribute:derive>
+    <attribute:diagnostic>plot_all</attribute:diagnostic>
+    <attribute:end_year>2160</attribute:end_year>
+    <attribute:ensemble>r1i1p1f2</attribute:ensemble>
+    <attribute:exp>esm-1pct-brch-1000PgC</attribute:exp>
+    <attribute:filename>/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc</attribute:filename>
+    <attribute:force_derivation>False</attribute:force_derivation>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:grid>gr</attribute:grid>
+    <attribute:institute>['MIROC']</attribute:institute>
+    <attribute:long_name>Atlantic Meridional Overturning Circulation</attribute:long_name>
+    <attribute:mip>Omon</attribute:mip>
+    <attribute:modeling_realm>['ocean']</attribute:modeling_realm>
+    <attribute:original_short_name>amoc</attribute:original_short_name>
+    <attribute:preprocessor>pp_amoc_11year_rolling_window</attribute:preprocessor>
+    <attribute:project>CMIP6</attribute:project>
+    <attribute:recipe_dataset_index>13</attribute:recipe_dataset_index>
+    <attribute:short_name>amoc</attribute:short_name>
+    <attribute:standard_name></attribute:standard_name>
+    <attribute:start_year>1913</attribute:start_year>
+    <attribute:timerange>1913/2160</attribute:timerange>
+    <attribute:units>kg s-1</attribute:units>
+    <attribute:variable_group>amoc_1pct</attribute:variable_group>
+    <preprocessor:convert_units>{'units': 'Tg s-1'}</preprocessor:convert_units>
+    <preprocessor:derive>{'short_name': 'amoc', 'standard_name': '', 'long_name': 'Atlantic Meridional Overturning Circulation', 'units': 'kg s-1'}</preprocessor:derive>
+    <preprocessor:remove_supplementary_variables>{}</preprocessor:remove_supplementary_variables>
+    <preprocessor:save>{'compress': False, 'compute': False, 'filename': PosixPath('/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc')}</preprocessor:save>
+    <preprocessor:timeseries_filter>{'window': 132, 'span': 132, 'filter_stats': 'mean'}</preprocessor:timeseries_filter>
+  </prov:entity>
+  <prov:wasStartedBy>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+    <prov:trigger prov:ref="recipe:recipe_zecmip_time_amoc.yml"/>
+    <prov:starter prov:ref="software:esmvaltool==2.15.0"/>
+  </prov:wasStartedBy>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/MIROC/MIROC-ES2L/esm-1pct-brch-1000PgC/r1i1p1f2/Omon/msftmz/gr/v20210317/msftmz_Omon_MIROC-ES2L_esm-1pct-brch-1000PgC_r1i1p1f2_gr_211301-216012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>23010.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:creation_date>2021-02-01T09:32:43Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.28</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>2</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.MIROC.MIROC-ES2L.esm-1pct-brch-1000PgC.none.r1i1p1f2</attribute:further_info_url>
+    <attribute:grid>data regridded to a CMIP6 standard 1x1 degree latxlon</attribute:grid>
+    <attribute:grid_label>gr</attribute:grid_label>
+    <attribute:history>2021-02-01T09:32:43Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>JAMSTEC (Japan Agency for Marine-Earth Science and Technology, Kanagawa 236-0001, Japan), AORI (Atmosphere and Ocean Research Institute, The University of Tokyo, Chiba 277-8564, Japan), NIES (National Institute for Environmental Studies, Ibaraki 305-8506, Japan), and R-CCS (RIKEN Center for Computational Science, Hyogo 650-0047, Japan)</attribute:institution>
+    <attribute:institution_id>MIROC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by MIROC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses/). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file). The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:nominal_resolution>1x1 degree</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>esm-1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>MIROC-ES2L</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1850-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f2</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:source>MIROC-ES2L (2018): 
+aerosol: SPRINTARS6.0
+atmos: CCSR AGCM (T42; 128 x 64 longitude/latitude; 40 levels; top level 3 hPa)
+atmosChem: none
+land: MATSIRO6.0+VISIT-e ver.1.0
+landIce: none
+ocean: COCO4.9 (tripolar primarily 1deg; 360 x 256 longitude/latitude; 63 levels; top grid cell 0-2 m)
+ocnBgchem: OECO ver.2.0; NPZD-type with C/N/P/Fe/O cycles
+seaIce: COCO4.9</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/MIROC/MIROC-ES2L/esm-1pct-brch-1000PgC/r1i1p1f2/Omon/msftmz/gr/v20210317/msftmz_Omon_MIROC-ES2L_esm-1pct-brch-1000PgC_r1i1p1f2_gr_211301-216012.nc</attribute:source_file>
+    <attribute:source_id>MIROC-ES2L</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(06 November 2018) MD5:d0a12333b2450fdd2d9d815a3ed90e4f</attribute:table_info>
+    <attribute:title>MIROC-ES2L output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/c2555a58-f20e-4b3e-ae05-8b5a959bffd6</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f2</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/MIROC/MIROC-ES2L/esm-1pct-brch-1000PgC/r1i1p1f2/Omon/msftmz/gr/v20210317/msftmz_Omon_MIROC-ES2L_esm-1pct-brch-1000PgC_r1i1p1f2_gr_211301-216012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:activity prov:id="software:esmvaltool==2.15.0"/>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/MIROC/MIROC-ES2L/esm-1pct-brch-1000PgC/r1i1p1f2/Omon/msftmz/gr/v20210317/msftmz_Omon_MIROC-ES2L_esm-1pct-brch-1000PgC_r1i1p1f2_gr_191301-211212.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+</prov:document>

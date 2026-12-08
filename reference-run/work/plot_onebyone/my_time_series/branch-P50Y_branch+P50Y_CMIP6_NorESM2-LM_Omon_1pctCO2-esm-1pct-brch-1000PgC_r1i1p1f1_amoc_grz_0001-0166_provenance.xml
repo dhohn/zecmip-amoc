@@ -1,0 +1,1846 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<prov:document xmlns:task="https://www.esmvaltool.org/task" xmlns:recipe="https://www.esmvaltool.org/recipe" xmlns:software="https://www.esmvaltool.org/software" xmlns:attribute="https://www.esmvaltool.org/attribute" xmlns:project="https://www.esmvaltool.org/project" xmlns:author="https://www.esmvaltool.org/author" xmlns:file="https://www.esmvaltool.org/file" xmlns:preprocessor="https://www.esmvaltool.org/preprocessor" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_007101-008012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="recipe:recipe_zecmip_time_amoc.yml">
+    <attribute:description>Time series in ZECMIP</attribute:description>
+    <attribute:references>[]</attribute:references>
+  </prov:entity>
+  <prov:wasStartedBy>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+    <prov:trigger prov:ref="recipe:recipe_zecmip_time_amoc.yml"/>
+    <prov:starter prov:ref="software:esmvaltool==2.15.0"/>
+  </prov:wasStartedBy>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_014701-015612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:activity prov:id="task:plot_onebyone/my_time_series"/>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_001101-002012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_014701-015612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:33:42Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:33:42Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_014701-015612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/b6187a28-73cf-49f5-8655-648b87d6b7a3</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_014101-015012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T04:14:45Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T04:14:45Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_014101-015012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/d3a7d52c-77e1-4582-9289-db95763b5ba8</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_002101-003012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc">
+    <attribute:activity>CMIP</attribute:activity>
+    <attribute:alias>NorESM2-LM_1pctCO2</attribute:alias>
+    <attribute:dataset>NorESM2-LM</attribute:dataset>
+    <attribute:derive>True</attribute:derive>
+    <attribute:diagnostic>plot_onebyone</attribute:diagnostic>
+    <attribute:end_year>100</attribute:end_year>
+    <attribute:ensemble>r1i1p1f1</attribute:ensemble>
+    <attribute:exp>1pctCO2</attribute:exp>
+    <attribute:filename>/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc</attribute:filename>
+    <attribute:force_derivation>False</attribute:force_derivation>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:grid>grz</attribute:grid>
+    <attribute:institute>['NCC']</attribute:institute>
+    <attribute:long_name>Atlantic Meridional Overturning Circulation</attribute:long_name>
+    <attribute:mip>Omon</attribute:mip>
+    <attribute:modeling_realm>['ocean']</attribute:modeling_realm>
+    <attribute:original_short_name>amoc</attribute:original_short_name>
+    <attribute:preprocessor>pp_amoc_11year_rolling_window</attribute:preprocessor>
+    <attribute:project>CMIP6</attribute:project>
+    <attribute:recipe_dataset_index>18</attribute:recipe_dataset_index>
+    <attribute:short_name>amoc</attribute:short_name>
+    <attribute:start_year>1</attribute:start_year>
+    <attribute:timerange>0001/0100</attribute:timerange>
+    <attribute:units>kg s-1</attribute:units>
+    <attribute:variable_group>amoc</attribute:variable_group>
+    <preprocessor:convert_units>{'units': 'Tg s-1'}</preprocessor:convert_units>
+    <preprocessor:derive>{'short_name': 'amoc', 'standard_name': '', 'long_name': 'Atlantic Meridional Overturning Circulation', 'units': 'kg s-1'}</preprocessor:derive>
+    <preprocessor:remove_supplementary_variables>{}</preprocessor:remove_supplementary_variables>
+    <preprocessor:save>{'compress': False, 'compute': False, 'filename': PosixPath('/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc')}</preprocessor:save>
+    <preprocessor:timeseries_filter>{'window': 132, 'span': 132, 'filter_stats': 'mean'}</preprocessor:timeseries_filter>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_008101-009012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:05:21Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:05:21Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_008101-009012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/d320a41e-d7d0-41aa-b1ba-8651b1502481</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_012101-013012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_004101-005012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_007701-008612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T14:59:50Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T14:59:50Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_007701-008612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/3488f918-785d-4908-9c7e-f0b765fcce05</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_010101-011012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:02:26Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:02:26Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_010101-011012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/af4b9a47-9150-4bf6-9052-455cafe2c032</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_011701-012612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_007701-008612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:activity prov:id="task:plot_onebyone/amoc"/>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_012701-013612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_011101-012012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:11:13Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:11:13Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_011101-012012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/c3e7330a-12d1-4b5b-b7c5-c5a170df483f</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_009101-010012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:05:22Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:05:22Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_009101-010012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/9fadffa0-5d51-4ba9-9445-d307d3e8fba1</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_001101-002012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T02:59:32Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T02:59:32Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_001101-002012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/57864d73-9d8f-46d8-902a-33aee7661510</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_009701-010612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_007701-008612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_009101-010012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_000101-001012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T02:33:39Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T02:33:39Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_000101-001012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/352db6fe-c105-4b6c-81b8-ef2e62233ef2</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_006701-007612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_002101-003012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T02:59:56Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T02:59:56Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_002101-003012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/e8a0149d-4ead-4a80-ac34-07b0cc2f8618</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_011101-012012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_007101-008012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_015701-016612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_006101-007012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:01:35Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:01:35Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_006101-007012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/f59bb8f7-b6c3-4f69-a1bd-d78470105556</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_003101-004012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_008101-009012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_005101-006012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:00:53Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:00:53Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_005101-006012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/87ade286-1acf-485e-968f-0a98ad780094</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_012701-013612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_014101-015012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_009101-010012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_009701-010612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:13:01Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:13:01Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_009701-010612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/9801f977-16c6-4ec6-835b-b2dd0ff99016</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_008701-009612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_003101-004012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_015701-016612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:26:26Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:26:26Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_015701-016612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/683691e6-d6a2-4bcd-a73f-5c657b06e965</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasStartedBy>
+    <prov:activity prov:ref="task:plot_onebyone/my_time_series"/>
+    <prov:trigger prov:ref="recipe:recipe_zecmip_time_amoc.yml"/>
+    <prov:starter prov:ref="software:esmvaltool==2.15.0"/>
+  </prov:wasStartedBy>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_012101-013012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T04:02:29Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T04:02:29Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_012101-013012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/82b203d5-f49a-4a1a-80be-ddac5bcf58ad</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_005101-006012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_000101-001012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/work/plot_onebyone/my_time_series/branch-P50Y_branch+P50Y_CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/my_time_series"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_013701-014612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:22:47Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:22:47Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_013701-014612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/74e29749-17ef-4bdc-bac0-073d46051eb5</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc">
+    <attribute:activity>['CMIP', 'C4MIP']</attribute:activity>
+    <attribute:alias>NorESM2-LM_1pctCO2-esm-1pct-brch-1000PgC</attribute:alias>
+    <attribute:dataset>NorESM2-LM</attribute:dataset>
+    <attribute:derive>True</attribute:derive>
+    <attribute:diagnostic>plot_onebyone</attribute:diagnostic>
+    <attribute:end_year>166</attribute:end_year>
+    <attribute:ensemble>r1i1p1f1</attribute:ensemble>
+    <attribute:exp>['1pctCO2', 'esm-1pct-brch-1000PgC']</attribute:exp>
+    <attribute:filename>/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc</attribute:filename>
+    <attribute:force_derivation>False</attribute:force_derivation>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:grid>grz</attribute:grid>
+    <attribute:institute>['NCC']</attribute:institute>
+    <attribute:long_name>Atlantic Meridional Overturning Circulation</attribute:long_name>
+    <attribute:mip>Omon</attribute:mip>
+    <attribute:modeling_realm>['ocean']</attribute:modeling_realm>
+    <attribute:original_short_name>amoc</attribute:original_short_name>
+    <attribute:preprocessor>pp_amoc_11year_rolling_window</attribute:preprocessor>
+    <attribute:project>CMIP6</attribute:project>
+    <attribute:recipe_dataset_index>20</attribute:recipe_dataset_index>
+    <attribute:short_name>amoc</attribute:short_name>
+    <attribute:start_year>1</attribute:start_year>
+    <attribute:timerange>0001/0166</attribute:timerange>
+    <attribute:units>kg s-1</attribute:units>
+    <attribute:variable_group>amoc</attribute:variable_group>
+    <preprocessor:convert_units>{'units': 'Tg s-1'}</preprocessor:convert_units>
+    <preprocessor:derive>{'short_name': 'amoc', 'standard_name': '', 'long_name': 'Atlantic Meridional Overturning Circulation', 'units': 'kg s-1'}</preprocessor:derive>
+    <preprocessor:remove_supplementary_variables>{}</preprocessor:remove_supplementary_variables>
+    <preprocessor:save>{'compress': False, 'compute': False, 'filename': PosixPath('/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc')}</preprocessor:save>
+    <preprocessor:timeseries_filter>{'window': 132, 'span': 132, 'filter_stats': 'mean'}</preprocessor:timeseries_filter>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_006701-007612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T14:22:31Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T14:22:31Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_006701-007612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/25270da2-d4e6-400a-af1a-7fa1e1d2c929</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc">
+    <attribute:activity>C4MIP</attribute:activity>
+    <attribute:alias>NorESM2-LM_esm-1pct-brch-1000PgC</attribute:alias>
+    <attribute:dataset>NorESM2-LM</attribute:dataset>
+    <attribute:derive>True</attribute:derive>
+    <attribute:diagnostic>plot_onebyone</attribute:diagnostic>
+    <attribute:end_year>166</attribute:end_year>
+    <attribute:ensemble>r1i1p1f1</attribute:ensemble>
+    <attribute:exp>esm-1pct-brch-1000PgC</attribute:exp>
+    <attribute:filename>/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc</attribute:filename>
+    <attribute:force_derivation>False</attribute:force_derivation>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:grid>grz</attribute:grid>
+    <attribute:institute>['NCC']</attribute:institute>
+    <attribute:long_name>Atlantic Meridional Overturning Circulation</attribute:long_name>
+    <attribute:mip>Omon</attribute:mip>
+    <attribute:modeling_realm>['ocean']</attribute:modeling_realm>
+    <attribute:original_short_name>amoc</attribute:original_short_name>
+    <attribute:preprocessor>pp_amoc_11year_rolling_window</attribute:preprocessor>
+    <attribute:project>CMIP6</attribute:project>
+    <attribute:recipe_dataset_index>19</attribute:recipe_dataset_index>
+    <attribute:short_name>amoc</attribute:short_name>
+    <attribute:start_year>67</attribute:start_year>
+    <attribute:timerange>0067/0166</attribute:timerange>
+    <attribute:units>kg s-1</attribute:units>
+    <attribute:variable_group>amoc</attribute:variable_group>
+    <preprocessor:convert_units>{'units': 'Tg s-1'}</preprocessor:convert_units>
+    <preprocessor:derive>{'short_name': 'amoc', 'standard_name': '', 'long_name': 'Atlantic Meridional Overturning Circulation', 'units': 'kg s-1'}</preprocessor:derive>
+    <preprocessor:remove_supplementary_variables>{}</preprocessor:remove_supplementary_variables>
+    <preprocessor:save>{'compress': False, 'compute': False, 'filename': PosixPath('/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc')}</preprocessor:save>
+    <preprocessor:timeseries_filter>{'window': 132, 'span': 132, 'filter_stats': 'mean'}</preprocessor:timeseries_filter>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_013701-014612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_005101-006012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_009701-010612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_008701-009612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:04:45Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:04:45Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_008701-009612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/0989c071-5d7d-420c-91b0-e260700ef121</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_007101-008012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:05:42Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:05:42Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_007101-008012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/c68c8b4c-e4e0-4580-ba63-da442aea10c1</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_015701-016612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_001101-002012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_013701-014612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_003101-004012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:01:12Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:01:12Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_003101-004012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/d907d2d1-56ee-4ca0-8614-c499a9c2f792</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_011701-012612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:23:20Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:23:20Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_011701-012612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/468f8465-c59a-4d19-a80a-446885a0bf55</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_010701-011612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_013101-014012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T04:16:17Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T04:16:17Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_013101-014012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/cd04486b-2bf5-452c-82b5-597fe49c1a48</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/work/plot_onebyone/my_time_series/branch-P50Y_branch+P50Y_CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/my_time_series"/>
+  </prov:wasDerivedFrom>
+  <prov:activity prov:id="software:esmvaltool==2.15.0"/>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_012701-013612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:44:16Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:44:16Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_012701-013612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/ba5768de-85b4-4a24-a6d9-953ab67ba058</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/zecmip-amoc/reference-run/work/plot_onebyone/my_time_series/branch-P50Y_branch+P50Y_CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc">
+    <attribute:caption>11-year moving average of Atlantic Meridional Overturning Circulation</attribute:caption>
+    <attribute:compute>something else</attribute:compute>
+    <attribute:domains>('global', 'mid-latitudes', 'polar', 'tropics')</attribute:domains>
+    <attribute:end_time>branch+P50Y</attribute:end_time>
+    <attribute:grouping>onebyone</attribute:grouping>
+    <attribute:mean_window>P20Y</attribute:mean_window>
+    <attribute:plot_types>('time series', 'zonal mean')</attribute:plot_types>
+    <attribute:references>['acknow_project']</attribute:references>
+    <attribute:script>my_time_series</attribute:script>
+    <attribute:script_file>my_time_series.py</attribute:script_file>
+    <attribute:start_time>branch-P50Y</attribute:start_time>
+    <attribute:statistics>('mean',)</attribute:statistics>
+    <attribute:themes>('biogeochemistry',)</attribute:themes>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_014701-015612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_010701-011612.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 0067-01-01 of 1pctCO2</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>24090.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>24090.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-11-13T15:05:35Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-11-13T15:05:35Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0001-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_010701-011612.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM AER BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:0bb394a356ef9d214d027f1aca45853e</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/828e9300-aa51-4d6f-97e6-adf2c1a94cac</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_010101-011012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_013101-014012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_006701-007612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_002101-003012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_008701-009612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_004101-005012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/work/plot_onebyone/my_time_series/branch-P50Y_branch+P50Y_CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/my_time_series"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_004101-005012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>Hybrid-restart from year 1600-01-01 of piControl</attribute:branch_method>
+    <attribute:branch_time>0.0</attribute:branch_time>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>430335.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.5.0</attribute:cmor_version>
+    <attribute:contact>Please send any requests or bug reports to noresm-ncc@met.no.</attribute:contact>
+    <attribute:creation_date>2019-08-18T03:01:28Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.31</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NCC.NorESM2-LM.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>zonal mean or integral</attribute:grid>
+    <attribute:grid_label>grz</attribute:grid_label>
+    <attribute:history>2019-08-18T03:01:28Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>NorESM Climate modeling Consortium consisting of CICERO (Center for International Climate and Environmental Research, Oslo 0349), MET-Norway (Norwegian Meteorological Institute, Oslo 0313), NERSC (Nansen Environmental and Remote Sensing Center, Bergen 5006), NILU (Norwegian Institute for Air Research, Kjeller 2027), UiB (University of Bergen, Bergen 5007), UiO (University of Oslo, Oslo 0313) and UNI (Uni Research, Bergen 5008), Norway. Mailing address: NCC, c/o MET-Norway, Henrik Mohns plass 1, Oslo 0313, Norway</attribute:institution>
+    <attribute:institution_id>NCC</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NCC is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>NorESM2-LM</attribute:model_id>
+    <attribute:nominal_resolution>100 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>NorESM2-LM</attribute:parent_source_id>
+    <attribute:parent_sub_experiment_id>none</attribute:parent_sub_experiment_id>
+    <attribute:parent_time_units>days since 0421-01-01</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:run_variant>N/A</attribute:run_variant>
+    <attribute:source>NorESM2-LM (2017): 
+aerosol: OsloAero
+atmos: CAM-OSLO (2 degree resolution; 144 x 96; 32 levels; top level 3 mb)
+atmosChem: OsloChemSimp
+land: CLM
+landIce: CISM
+ocean: MICOM (1 degree resolution; 360 x 384; 70 levels; top grid cell minimum 0-2.5 m [native model uses hybrid density and generic upper-layer coordinate interpolated to z-level for contributed data])
+ocnBgchem: HAMOCC
+seaIce: CICE</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_004101-005012.nc</attribute:source_file>
+    <attribute:source_id>NorESM2-LM</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(24 July 2019) MD5:08e314340b9dd440c36c1b8e484514f4</attribute:table_info>
+    <attribute:title>NorESM2-LM output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/547dfa2a-ef22-4086-83e8-f2cadf6f9125</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_000101-001012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_006101-007012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_011701-012612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_008101-009012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NCC/NorESM2-LM/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/grz/v20191108/msftmz_Omon_NorESM2-LM_esm-1pct-brch-1000PgC_r1i1p1f1_grz_010701-011612.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_onebyone/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NCC/NorESM2-LM/1pctCO2/r1i1p1f1/Omon/msftmz/grz/v20190815/msftmz_Omon_NorESM2-LM_1pctCO2_r1i1p1f1_grz_006101-007012.nc"/>
+    <prov:activity prov:ref="task:plot_onebyone/amoc"/>
+  </prov:wasDerivedFrom>
+</prov:document>

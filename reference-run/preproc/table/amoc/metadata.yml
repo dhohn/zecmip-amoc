@@ -1,0 +1,700 @@
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_ACCESS-ESM1-5_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0101-0268.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: ACCESS-ESM1-5_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: ACCESS-ESM1-5
+  derive: true
+  diagnostic: table
+  end_year: 268
+  ensemble: r1i1p1f1
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_ACCESS-ESM1-5_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0101-0268.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - CSIRO
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 2
+  short_name: amoc
+  standard_name: ''
+  start_year: 101
+  timerange: 0101/0268
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_ACCESS-ESM1-5_Omon_1pctCO2_r1i1p1f1_amoc_gn_0101-0200.nc
+: activity: CMIP
+  alias: ACCESS-ESM1-5_1pctCO2
+  dataset: ACCESS-ESM1-5
+  derive: true
+  diagnostic: table
+  end_year: 200
+  ensemble: r1i1p1f1
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_ACCESS-ESM1-5_Omon_1pctCO2_r1i1p1f1_amoc_gn_0101-0200.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - CSIRO
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 0
+  short_name: amoc
+  standard_name: ''
+  start_year: 101
+  timerange: 0101/0200
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_ACCESS-ESM1-5_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0168-0268.nc
+: activity: C4MIP
+  alias: ACCESS-ESM1-5_esm-1pct-brch-1000PgC
+  dataset: ACCESS-ESM1-5
+  derive: true
+  diagnostic: table
+  end_year: 268
+  ensemble: r1i1p1f1
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_ACCESS-ESM1-5_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0168-0268.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - CSIRO
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 1
+  short_name: amoc
+  standard_name: ''
+  start_year: 168
+  timerange: 0168/0268
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CESM2_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0001-0217.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: CESM2_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: CESM2
+  derive: true
+  diagnostic: table
+  end_year: 217
+  ensemble: r1i1p1f1
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CESM2_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0001-0217.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - NCAR
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 5
+  short_name: amoc
+  standard_name: ''
+  start_year: 1
+  timerange: 0001/0217
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CESM2_Omon_1pctCO2_r1i1p1f1_amoc_gn_0001-0100.nc
+: activity: CMIP
+  alias: CESM2_1pctCO2
+  dataset: CESM2
+  derive: true
+  diagnostic: table
+  end_year: 100
+  ensemble: r1i1p1f1
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CESM2_Omon_1pctCO2_r1i1p1f1_amoc_gn_0001-0100.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - NCAR
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 3
+  short_name: amoc
+  standard_name: ''
+  start_year: 1
+  timerange: 0001/0100
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CESM2_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0068-0217.nc
+: activity: C4MIP
+  alias: CESM2_esm-1pct-brch-1000PgC
+  dataset: CESM2
+  derive: true
+  diagnostic: table
+  end_year: 217
+  ensemble: r1i1p1f1
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CESM2_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_0068-0217.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - NCAR
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 4
+  short_name: amoc
+  standard_name: ''
+  start_year: 68
+  timerange: 0068/0217
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CanESM5_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p2f1_amoc_gn_1850-2010.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: CanESM5_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: CanESM5
+  derive: true
+  diagnostic: table
+  end_year: 2010
+  ensemble: r1i1p2f1
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CanESM5_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p2f1_amoc_gn_1850-2010.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - CCCma
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 8
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/2010
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CanESM5_Omon_1pctCO2_r1i1p2f1_amoc_gn_1850-1999.nc
+: activity: CMIP
+  alias: CanESM5_1pctCO2
+  dataset: CanESM5
+  derive: true
+  diagnostic: table
+  end_year: 1999
+  ensemble: r1i1p2f1
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CanESM5_Omon_1pctCO2_r1i1p2f1_amoc_gn_1850-1999.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - CCCma
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 6
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/1999
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CanESM5_Omon_esm-1pct-brch-1000PgC_r1i1p2f1_amoc_gn_1911-2010.nc
+: activity: C4MIP
+  alias: CanESM5_esm-1pct-brch-1000PgC
+  dataset: CanESM5
+  derive: true
+  diagnostic: table
+  end_year: 2010
+  ensemble: r1i1p2f1
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_CanESM5_Omon_esm-1pct-brch-1000PgC_r1i1p2f1_amoc_gn_1911-2010.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - CCCma
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 7
+  short_name: amoc
+  standard_name: ''
+  start_year: 1911
+  timerange: 1911/2010
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: GISS-E2-1-G-CC_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: GISS-E2-1-G-CC
+  derive: true
+  diagnostic: table
+  end_year: 2099
+  ensemble: r1i1p1f1
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - NASA-GISS
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 11
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/2099
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_GISS-E2-1-G-CC_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1920-2099.nc
+: activity: C4MIP
+  alias: GISS-E2-1-G-CC_esm-1pct-brch-1000PgC
+  dataset: GISS-E2-1-G-CC
+  derive: true
+  diagnostic: table
+  end_year: 2099
+  ensemble: r1i1p1f1
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_GISS-E2-1-G-CC_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1920-2099.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - NASA-GISS
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 10
+  short_name: amoc
+  standard_name: ''
+  start_year: 1920
+  timerange: 1920/2099
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_GISS-E2-1-G_Omon_1pctCO2_r1i1p1f1_amoc_gn_1850-1999.nc
+: activity: CMIP
+  alias: GISS-E2-1-G
+  dataset: GISS-E2-1-G
+  derive: true
+  diagnostic: table
+  end_year: 1999
+  ensemble: r1i1p1f1
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_GISS-E2-1-G_Omon_1pctCO2_r1i1p1f1_amoc_gn_1850-1999.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - NASA-GISS
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 9
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/1999
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MIROC-ES2L_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1850-2160.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: MIROC-ES2L_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: MIROC-ES2L
+  derive: true
+  diagnostic: table
+  end_year: 2160
+  ensemble: r1i1p1f2
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MIROC-ES2L_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1850-2160.nc
+  force_derivation: false
+  frequency: mon
+  grid: gr
+  institute:
+  - MIROC
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 14
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/2160
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MIROC-ES2L_Omon_1pctCO2_r1i1p1f2_amoc_gr_1850-1999.nc
+: activity: CMIP
+  alias: MIROC-ES2L_1pctCO2
+  dataset: MIROC-ES2L
+  derive: true
+  diagnostic: table
+  end_year: 1999
+  ensemble: r1i1p1f2
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MIROC-ES2L_Omon_1pctCO2_r1i1p1f2_amoc_gr_1850-1999.nc
+  force_derivation: false
+  frequency: mon
+  grid: gr
+  institute:
+  - MIROC
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 12
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/1999
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc
+: activity: C4MIP
+  alias: MIROC-ES2L_esm-1pct-brch-1000PgC
+  dataset: MIROC-ES2L
+  derive: true
+  diagnostic: table
+  end_year: 2160
+  ensemble: r1i1p1f2
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MIROC-ES2L_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gr_1913-2160.nc
+  force_derivation: false
+  frequency: mon
+  grid: gr
+  institute:
+  - MIROC
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 13
+  short_name: amoc
+  standard_name: ''
+  start_year: 1913
+  timerange: 1913/2160
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MPI-ESM1-2-LR_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: MPI-ESM1-2-LR_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: MPI-ESM1-2-LR
+  derive: true
+  diagnostic: table
+  end_year: 2099
+  ensemble: r1i1p1f1
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MPI-ESM1-2-LR_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - MPI-M
+  - AWI
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 17
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/2099
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MPI-ESM1-2-LR_Omon_1pctCO2_r1i1p1f1_amoc_gn_1850-1999.nc
+: activity: CMIP
+  alias: MPI-ESM1-2-LR_1pctCO2
+  dataset: MPI-ESM1-2-LR
+  derive: true
+  diagnostic: table
+  end_year: 1999
+  ensemble: r1i1p1f1
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MPI-ESM1-2-LR_Omon_1pctCO2_r1i1p1f1_amoc_gn_1850-1999.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - MPI-M
+  - AWI
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 15
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/1999
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MPI-ESM1-2-LR_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1915-2099.nc
+: activity: C4MIP
+  alias: MPI-ESM1-2-LR_esm-1pct-brch-1000PgC
+  dataset: MPI-ESM1-2-LR
+  derive: true
+  diagnostic: table
+  end_year: 2099
+  ensemble: r1i1p1f1
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_MPI-ESM1-2-LR_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1915-2099.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - MPI-M
+  - AWI
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 16
+  short_name: amoc
+  standard_name: ''
+  start_year: 1915
+  timerange: 1915/2099
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: NorESM2-LM_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: NorESM2-LM
+  derive: true
+  diagnostic: table
+  end_year: 166
+  ensemble: r1i1p1f1
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0001-0166.nc
+  force_derivation: false
+  frequency: mon
+  grid: grz
+  institute:
+  - NCC
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 20
+  short_name: amoc
+  standard_name: ''
+  start_year: 1
+  timerange: 0001/0166
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc
+: activity: CMIP
+  alias: NorESM2-LM_1pctCO2
+  dataset: NorESM2-LM
+  derive: true
+  diagnostic: table
+  end_year: 100
+  ensemble: r1i1p1f1
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_NorESM2-LM_Omon_1pctCO2_r1i1p1f1_amoc_grz_0001-0100.nc
+  force_derivation: false
+  frequency: mon
+  grid: grz
+  institute:
+  - NCC
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 18
+  short_name: amoc
+  standard_name: ''
+  start_year: 1
+  timerange: 0001/0100
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc
+: activity: C4MIP
+  alias: NorESM2-LM_esm-1pct-brch-1000PgC
+  dataset: NorESM2-LM
+  derive: true
+  diagnostic: table
+  end_year: 166
+  ensemble: r1i1p1f1
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_NorESM2-LM_Omon_esm-1pct-brch-1000PgC_r1i1p1f1_amoc_grz_0067-0166.nc
+  force_derivation: false
+  frequency: mon
+  grid: grz
+  institute:
+  - NCC
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 19
+  short_name: amoc
+  standard_name: ''
+  start_year: 67
+  timerange: 0067/0166
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_UKESM1-0-LL_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gn_1850-2181.nc
+: activity:
+  - CMIP
+  - C4MIP
+  alias: UKESM1-0-LL_1pctCO2-esm-1pct-brch-1000PgC
+  dataset: UKESM1-0-LL
+  derive: true
+  diagnostic: table
+  end_year: 2181
+  ensemble: r1i1p1f2
+  exp: 1pctCO2-esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_UKESM1-0-LL_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gn_1850-2181.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - MOHC
+  - NERC
+  - NIMS-KMA
+  - NIWA
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 23
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/2181
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_UKESM1-0-LL_Omon_1pctCO2_r1i1p1f2_amoc_gn_1850-1999.nc
+: activity: CMIP
+  alias: UKESM1-0-LL_1pctCO2
+  dataset: UKESM1-0-LL
+  derive: true
+  diagnostic: table
+  end_year: 1999
+  ensemble: r1i1p1f2
+  exp: 1pctCO2
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_UKESM1-0-LL_Omon_1pctCO2_r1i1p1f2_amoc_gn_1850-1999.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - MOHC
+  - NERC
+  - NIMS-KMA
+  - NIWA
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 21
+  short_name: amoc
+  standard_name: ''
+  start_year: 1850
+  timerange: 1850/1999
+  units: Tg s-1
+  variable_group: amoc
+? /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_UKESM1-0-LL_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gn_1916-2181.nc
+: activity: C4MIP
+  alias: UKESM1-0-LL_esm-1pct-brch-1000PgC
+  dataset: UKESM1-0-LL
+  derive: true
+  diagnostic: table
+  end_year: 2181
+  ensemble: r1i1p1f2
+  exp: esm-1pct-brch-1000PgC
+  filename: /zecmip-amoc/reference-run/preproc/table/amoc/CMIP6_UKESM1-0-LL_Omon_esm-1pct-brch-1000PgC_r1i1p1f2_amoc_gn_1916-2181.nc
+  force_derivation: false
+  frequency: mon
+  grid: gn
+  institute:
+  - MOHC
+  - NERC
+  - NIMS-KMA
+  - NIWA
+  long_name: Atlantic Meridional Overturning Circulation
+  mip: Omon
+  modeling_realm:
+  - ocean
+  preprocessor: pp_amoc_11year_rolling_window
+  project: CMIP6
+  recipe_dataset_index: 22
+  short_name: amoc
+  standard_name: ''
+  start_year: 1916
+  timerange: 1916/2181
+  units: Tg s-1
+  variable_group: amoc

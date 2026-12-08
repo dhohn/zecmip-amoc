@@ -1,0 +1,555 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<prov:document xmlns:project="https://www.esmvaltool.org/project" xmlns:recipe="https://www.esmvaltool.org/recipe" xmlns:author="https://www.esmvaltool.org/author" xmlns:task="https://www.esmvaltool.org/task" xmlns:file="https://www.esmvaltool.org/file" xmlns:software="https://www.esmvaltool.org/software" xmlns:attribute="https://www.esmvaltool.org/attribute" xmlns:preprocessor="https://www.esmvaltool.org/preprocessor" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <prov:activity prov:id="task:plot_all/amoc_1pct"/>
+  <prov:wasStartedBy>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+    <prov:trigger prov:ref="recipe:recipe_zecmip_time_amoc.yml"/>
+    <prov:starter prov:ref="software:esmvaltool==2.15.0"/>
+  </prov:wasStartedBy>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_190001-192012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_185001-189912.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_192101-197012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_190001-192012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:comment>1 percent per year increase in CO2 to 2xCO2</attribute:comment>
+    <attribute:contact>cmip-giss-l@lists.nasa.gov</attribute:contact>
+    <attribute:creation_date>2025-01-15T14:26:15Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2025-01-15T14:26:15Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is released with a Creative Commons Zero Universal (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) and has no restrictions on its use. Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for more general terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>E213CO2x2aF40oQ40</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1850-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2.1G (2019): 
+aerosol: Varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2.5x2 degree; 144x90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: Varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: none
+ocean: GISS Ocean (GO1, 1 degree; 360x180 longitude/latitude; 40 levels; top grid cell 0-10 m)
+ocnBgchem: none
+seaIce: GISS SI</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_190001-192012.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:4c3c1250e276db30d1b1aeee81f1da71</attribute:table_info>
+    <attribute:title>GISS-E2-1-G output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/756d91bd-0ea3-444d-b1dc-47a723991a33</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_205101-209912.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:contact>Kenneth Lo (cdkkl@giss.nasa.gov)</attribute:contact>
+    <attribute:creation_date>2020-11-15T08:03:11Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G-CC.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2020-11-15T08:03:11Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>Egigcc_exp52</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>esm-1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G-CC</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1920-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2-1-G-CC (2019): 
+aerosol: varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2 x 2.5 degrees; 144 x 90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: Fixed
+ocean: GISS Ocean (1 deg; 360 x 180 longitude/latitude; 40 levels; top grid cell 0-10m)
+ocnBgchem: NOBM (NASA Ocean Biogeochemistry Model; same grid as ocean)
+seaIce: GISS SI (same grid as ocean)</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_205101-209912.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G-CC</attribute:source_id>
+    <attribute:source_type>AOGCM BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:1fc78f7af4d0af8e60714116c8d9fac9</attribute:table_info>
+    <attribute:title>GISS-E2-1-G-CC output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/9ba16695-9d5d-4429-a1d2-6a42088a30fa</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_200101-205012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_197101-200012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="recipe:recipe_zecmip_time_amoc.yml">
+    <attribute:description>Time series in ZECMIP</attribute:description>
+    <attribute:references>[]</attribute:references>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_192001-195012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:contact>Kenneth Lo (cdkkl@giss.nasa.gov)</attribute:contact>
+    <attribute:creation_date>2020-11-14T22:10:09Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G-CC.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2020-11-14T22:10:09Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>Egigcc_exp52</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>esm-1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G-CC</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1920-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2-1-G-CC (2019): 
+aerosol: varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2 x 2.5 degrees; 144 x 90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: Fixed
+ocean: GISS Ocean (1 deg; 360 x 180 longitude/latitude; 40 levels; top grid cell 0-10m)
+ocnBgchem: NOBM (NASA Ocean Biogeochemistry Model; same grid as ocean)
+seaIce: GISS SI (same grid as ocean)</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_192001-195012.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G-CC</attribute:source_id>
+    <attribute:source_type>AOGCM BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:1fc78f7af4d0af8e60714116c8d9fac9</attribute:table_info>
+    <attribute:title>GISS-E2-1-G-CC output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/a31a6e53-043f-4cf5-b999-a164793c7400</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_195101-200012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:contact>Kenneth Lo (cdkkl@giss.nasa.gov)</attribute:contact>
+    <attribute:creation_date>2020-11-15T01:17:01Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G-CC.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2020-11-15T01:17:01Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>Egigcc_exp52</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>esm-1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G-CC</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1920-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2-1-G-CC (2019): 
+aerosol: varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2 x 2.5 degrees; 144 x 90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: Fixed
+ocean: GISS Ocean (1 deg; 360 x 180 longitude/latitude; 40 levels; top grid cell 0-10m)
+ocnBgchem: NOBM (NASA Ocean Biogeochemistry Model; same grid as ocean)
+seaIce: GISS SI (same grid as ocean)</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_195101-200012.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G-CC</attribute:source_id>
+    <attribute:source_type>AOGCM BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:1fc78f7af4d0af8e60714116c8d9fac9</attribute:table_info>
+    <attribute:title>GISS-E2-1-G-CC output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/7f9d8efe-bce3-4b73-8210-abbb0af0f7d1</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:activity prov:id="software:esmvaltool==2.15.0"/>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_197101-200012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:comment>1 percent per year increase in CO2 to 4xCO2</attribute:comment>
+    <attribute:contact>cmip-giss-l@lists.nasa.gov</attribute:contact>
+    <attribute:creation_date>2025-01-15T14:50:28Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2025-01-15T14:50:28Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is released with a Creative Commons Zero Universal (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) and has no restrictions on its use. Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for more general terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>E213CO2x4aF40oQ40</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1850-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2.1G (2019): 
+aerosol: Varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2.5x2 degree; 144x90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: Varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: none
+ocean: GISS Ocean (GO1, 1 degree; 360x180 longitude/latitude; 40 levels; top grid cell 0-10 m)
+ocnBgchem: none
+seaIce: GISS SI</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_197101-200012.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:4c3c1250e276db30d1b1aeee81f1da71</attribute:table_info>
+    <attribute:title>GISS-E2-1-G output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/091e742f-f94f-4b5f-a3b1-4a69f45f717f</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_192001-195012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_200101-205012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>C4MIP CDRMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:contact>Kenneth Lo (cdkkl@giss.nasa.gov)</attribute:contact>
+    <attribute:creation_date>2020-11-15T04:30:16Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>zero emissions simulation branched from 1% run after 1000 PgC cumulative emission</attribute:experiment>
+    <attribute:experiment_id>esm-1pct-brch-1000PgC</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G-CC.esm-1pct-brch-1000PgC.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2020-11-15T04:30:16Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is licensed under a Creative Commons Attribution ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>Egigcc_exp52</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>esm-1pctCO2</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G-CC</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1920-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2-1-G-CC (2019): 
+aerosol: varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2 x 2.5 degrees; 144 x 90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: Fixed
+ocean: GISS Ocean (1 deg; 360 x 180 longitude/latitude; 40 levels; top grid cell 0-10m)
+ocnBgchem: NOBM (NASA Ocean Biogeochemistry Model; same grid as ocean)
+seaIce: GISS SI (same grid as ocean)</attribute:source>
+    <attribute:source_file>/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_200101-205012.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G-CC</attribute:source_id>
+    <attribute:source_type>AOGCM BGC</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:1fc78f7af4d0af8e60714116c8d9fac9</attribute:table_info>
+    <attribute:title>GISS-E2-1-G-CC output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/a42407e2-c336-4280-8b3d-534d9ee97641</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_192101-197012.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:comment>1 percent per year increase in CO2 to 4xCO2</attribute:comment>
+    <attribute:contact>cmip-giss-l@lists.nasa.gov</attribute:contact>
+    <attribute:creation_date>2025-01-15T14:40:53Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2025-01-15T14:40:53Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is released with a Creative Commons Zero Universal (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) and has no restrictions on its use. Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for more general terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>E213CO2x4aF40oQ40</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1850-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2.1G (2019): 
+aerosol: Varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2.5x2 degree; 144x90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: Varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: none
+ocean: GISS Ocean (GO1, 1 degree; 360x180 longitude/latitude; 40 levels; top grid cell 0-10 m)
+ocnBgchem: none
+seaIce: GISS SI</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_192101-197012.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:4c3c1250e276db30d1b1aeee81f1da71</attribute:table_info>
+    <attribute:title>GISS-E2-1-G output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/7525797c-444d-4f6d-90f7-f23354f08757</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:entity prov:id="file:/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_185001-189912.nc">
+    <attribute:Conventions>CF-1.7 CMIP-6.2</attribute:Conventions>
+    <attribute:activity_id>CMIP</attribute:activity_id>
+    <attribute:branch_method>standard</attribute:branch_method>
+    <attribute:branch_time_in_child>0.0</attribute:branch_time_in_child>
+    <attribute:branch_time_in_parent>0.0</attribute:branch_time_in_parent>
+    <attribute:cmor_version>3.3.2</attribute:cmor_version>
+    <attribute:comment>1 percent per year increase in CO2 to 2xCO2</attribute:comment>
+    <attribute:contact>cmip-giss-l@lists.nasa.gov</attribute:contact>
+    <attribute:creation_date>2025-01-15T14:17:20Z</attribute:creation_date>
+    <attribute:data_specs_version>01.00.23</attribute:data_specs_version>
+    <attribute:experiment>1 percent per year increase in CO2</attribute:experiment>
+    <attribute:experiment_id>1pctCO2</attribute:experiment_id>
+    <attribute:forcing_index>1</attribute:forcing_index>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:further_info_url>https://furtherinfo.es-doc.org/CMIP6.NASA-GISS.GISS-E2-1-G.1pctCO2.none.r1i1p1f1</attribute:further_info_url>
+    <attribute:grid>atmospheric grid: 144x90, ocean grid: 288x180</attribute:grid>
+    <attribute:grid_label>gn</attribute:grid_label>
+    <attribute:history>2025-01-15T14:17:20Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.</attribute:history>
+    <attribute:initialization_index>1</attribute:initialization_index>
+    <attribute:institution>Goddard Institute for Space Studies, New York, NY 10025, USA</attribute:institution>
+    <attribute:institution_id>NASA-GISS</attribute:institution_id>
+    <attribute:license>CMIP6 model data produced by NASA Goddard Institute for Space Studies is released with a Creative Commons Zero Universal (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) and has no restrictions on its use. Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for more general terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data can be found via the further_info_url (recorded as a global attribute in this file) and at https:///pcmdi.llnl.gov/. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.</attribute:license>
+    <attribute:mip_era>CMIP6</attribute:mip_era>
+    <attribute:model_id>E213CO2x2aF40oQ40</attribute:model_id>
+    <attribute:nominal_resolution>250 km</attribute:nominal_resolution>
+    <attribute:parent_activity_id>CMIP</attribute:parent_activity_id>
+    <attribute:parent_experiment_id>piControl</attribute:parent_experiment_id>
+    <attribute:parent_experiment_rip>r1i1p1</attribute:parent_experiment_rip>
+    <attribute:parent_mip_era>CMIP6</attribute:parent_mip_era>
+    <attribute:parent_source_id>GISS-E2-1-G</attribute:parent_source_id>
+    <attribute:parent_time_units>days since 1850-1-1</attribute:parent_time_units>
+    <attribute:parent_variant_label>r1i1p1f1</attribute:parent_variant_label>
+    <attribute:physics_index>1</attribute:physics_index>
+    <attribute:product>model-output</attribute:product>
+    <attribute:realization_index>1</attribute:realization_index>
+    <attribute:realm>ocean</attribute:realm>
+    <attribute:references>https://data.giss.nasa.gov/modelE/cmip6</attribute:references>
+    <attribute:source>GISS-E2.1G (2019): 
+aerosol: Varies with physics-version (p==1 none, p==3 OMA, p==4 TOMAS, p==5 MATRIX)
+atmos: GISS-E2.1 (2.5x2 degree; 144x90 longitude/latitude; 40 levels; top level 0.1 hPa)
+atmosChem: Varies with physics-version (p==1 Non-interactive, p&gt;1 GPUCCINI)
+land: GISS LSM
+landIce: none
+ocean: GISS Ocean (GO1, 1 degree; 360x180 longitude/latitude; 40 levels; top grid cell 0-10 m)
+ocnBgchem: none
+seaIce: GISS SI</attribute:source>
+    <attribute:source_file>/CMIP6/CMIP/NASA-GISS/GISS-E2-1-G-CC/1pctCO2/r1i1p1f1/Omon/msftmz/gn/v20250110/msftmz_Omon_GISS-E2-1-G-CC_1pctCO2_r1i1p1f1_gn_185001-189912.nc</attribute:source_file>
+    <attribute:source_id>GISS-E2-1-G</attribute:source_id>
+    <attribute:source_type>AOGCM</attribute:source_type>
+    <attribute:sub_experiment>none</attribute:sub_experiment>
+    <attribute:sub_experiment_id>none</attribute:sub_experiment_id>
+    <attribute:table_id>Omon</attribute:table_id>
+    <attribute:table_info>Creation Date:(21 March 2018) MD5:4c3c1250e276db30d1b1aeee81f1da71</attribute:table_info>
+    <attribute:title>GISS-E2-1-G output prepared for CMIP6</attribute:title>
+    <attribute:tracking_id>hdl:21.14100/aac17272-80a5-4eaa-8c86-33c63fef3a91</attribute:tracking_id>
+    <attribute:variable_id>msftmz</attribute:variable_id>
+    <attribute:variant_label>r1i1p1f1</attribute:variant_label>
+  </prov:entity>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_205101-209912.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:wasDerivedFrom>
+    <prov:generatedEntity prov:ref="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc"/>
+    <prov:usedEntity prov:ref="file:/CMIP6/C4MIP/NASA-GISS/GISS-E2-1-G-CC/esm-1pct-brch-1000PgC/r1i1p1f1/Omon/msftmz/gn/v20191202/msftmz_Omon_GISS-E2-1-G-CC_esm-1pct-brch-1000PgC_r1i1p1f1_gn_195101-200012.nc"/>
+    <prov:activity prov:ref="task:plot_all/amoc_1pct"/>
+  </prov:wasDerivedFrom>
+  <prov:entity prov:id="file:/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc">
+    <attribute:activity>['CMIP', 'C4MIP']</attribute:activity>
+    <attribute:alias>GISS-E2-1-G-CC_1pctCO2-esm-1pct-brch-1000PgC</attribute:alias>
+    <attribute:dataset>GISS-E2-1-G-CC</attribute:dataset>
+    <attribute:derive>True</attribute:derive>
+    <attribute:diagnostic>plot_all</attribute:diagnostic>
+    <attribute:end_year>2099</attribute:end_year>
+    <attribute:ensemble>r1i1p1f1</attribute:ensemble>
+    <attribute:exp>['1pctCO2', 'esm-1pct-brch-1000PgC']</attribute:exp>
+    <attribute:filename>/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc</attribute:filename>
+    <attribute:force_derivation>False</attribute:force_derivation>
+    <attribute:frequency>mon</attribute:frequency>
+    <attribute:grid>gn</attribute:grid>
+    <attribute:institute>['NASA-GISS']</attribute:institute>
+    <attribute:long_name>Atlantic Meridional Overturning Circulation</attribute:long_name>
+    <attribute:mip>Omon</attribute:mip>
+    <attribute:modeling_realm>['ocean']</attribute:modeling_realm>
+    <attribute:original_short_name>amoc</attribute:original_short_name>
+    <attribute:preprocessor>pp_amoc_11year_rolling_window</attribute:preprocessor>
+    <attribute:project>CMIP6</attribute:project>
+    <attribute:recipe_dataset_index>11</attribute:recipe_dataset_index>
+    <attribute:short_name>amoc</attribute:short_name>
+    <attribute:standard_name></attribute:standard_name>
+    <attribute:start_year>1850</attribute:start_year>
+    <attribute:timerange>1850/2099</attribute:timerange>
+    <attribute:units>kg s-1</attribute:units>
+    <attribute:variable_group>amoc_1pct</attribute:variable_group>
+    <preprocessor:convert_units>{'units': 'Tg s-1'}</preprocessor:convert_units>
+    <preprocessor:derive>{'short_name': 'amoc', 'standard_name': '', 'long_name': 'Atlantic Meridional Overturning Circulation', 'units': 'kg s-1'}</preprocessor:derive>
+    <preprocessor:remove_supplementary_variables>{}</preprocessor:remove_supplementary_variables>
+    <preprocessor:save>{'compress': False, 'compute': False, 'filename': PosixPath('/zecmip-amoc/reference-run/preproc/plot_all/amoc_1pct/CMIP6_GISS-E2-1-G-CC_Omon_1pctCO2-esm-1pct-brch-1000PgC_r1i1p1f1_amoc_gn_1850-2099.nc')}</preprocessor:save>
+    <preprocessor:timeseries_filter>{'window': 132, 'span': 132, 'filter_stats': 'mean'}</preprocessor:timeseries_filter>
+  </prov:entity>
+</prov:document>
